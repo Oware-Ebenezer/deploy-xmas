@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --font-festive: 'Festive', cursive;
+  --font-plus-jakarta-sans: 'Plus Jakarta Sans', sans-serif;
+}
