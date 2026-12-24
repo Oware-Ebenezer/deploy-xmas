@@ -1,7 +1,8 @@
-import { Star } from 'lucide-react';
+import { Star } from 'lucide-react'
 
-export const WishCard = ({to, message, from, isOpen=true}) => {
-    const line = `transition duration-700 motion-reduce:transition-none ${
+export const WishCard = ({ to, message, from, isOpen = true }) => {
+  // Every line shares this style. The delay on each line makes them appear one by one.
+  const line = `transition duration-700 motion-reduce:transition-none ${
     isOpen ? 'translate-y-0 opacity-100' : 'translate-y-3 opacity-0'
   }`
 
